@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "LogLife",
+    "slug": "loglife-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0ea5e9"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.loglife.mobile",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "LogLife precisa da sua localização para rastrear entregas em andamento.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "LogLife precisa da sua localização em segundo plano para manter o rastreamento ativo durante entregas.",
+        "NSLocationAlwaysUsageDescription": "LogLife precisa da sua localização em segundo plano para manter o rastreamento ativo durante entregas.",
+        "UIBackgroundModes": [
+          "location",
+          "fetch"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.loglife.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0ea5e9"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "FOREGROUND_SERVICE_LOCATION"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "LogLife precisa da sua localização em segundo plano para manter o rastreamento ativo durante entregas.",
+          "locationAlwaysPermission": "LogLife precisa da sua localização em segundo plano para manter o rastreamento ativo durante entregas.",
+          "locationWhenInUsePermission": "LogLife precisa da sua localização para rastrear entregas em andamento.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
